@@ -78,7 +78,7 @@ const handleBookupdateController=async(req,res)=>{
         }
 
     }catch(err){
-        return res.status(500).json({Message:err.message,Success:false})
+        return res.status(500).json ({Message:err.message,Success:false})
     }
 }
 
